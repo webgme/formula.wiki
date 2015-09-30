@@ -13,9 +13,20 @@ This document describe the use cases used to design the framework.
 * Upon non-conformation the model transformations are executed the gather the errors and the violating model elements that are then reported back to the user
 
 ### Use Case 2: Model initializer constraints for easy model creation from scratch
+* Constraints are expressed using the language of Formula 
+* The constraints are described in the meta models
+* The Formula domains are generated from the meta model and the constraints
+* The Formula partial models are generated form the models if there are any
+* Formula will solve the constraints to create models that don't exist in the GME model and satisfies the constraints
+* The generated models are merged back into the GME model.
 
 ### Use Case 3: Comparison of constraints on simple meta models using design space exploration
-(This is a generalization of the SHARPS policy comparison.)
+(This is a generalization of the SHARPS policy comparison. This is a far shot... but the framework should not make it impossible to do such things.)
+* There is a simple meta model described in GME that describe a very large design space
+* This simple meta is then forked to create two specialized languages (`langA` and `langB`) that differ only in the constraints (`conA` and `conB`) used to limit the valid design space
+* A Formula domain is generated from the meta model and the constraints of both languages
+* To compare the the two languages Formula is to find examples models for `conA and !conB` and `!conA and conB`
+* Based on which set of constraints Formula finds a valid model the relation of the languages can be derived
 
 # Re-Use Cases:
 ### Use Case 4: GECODE
