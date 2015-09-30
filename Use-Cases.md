@@ -45,10 +45,16 @@ This document describe the use cases used to design the framework.
 # Re-Use Cases:
 These use cases are meant to describe possible reuse of the WebGME-Formula constraint evaluation framework in support for other languages. 
 
-### Use Case r1: GECODE
+### Use Case r1: OCL
+
+### Use Case r2: Z3
+
+### Use Case r3: Drools Rules
+
+### Use Case r4: GECODE
 
 
-### Use Case r2: Drools Rules
+
 
 
 
