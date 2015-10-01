@@ -13,12 +13,14 @@ This document describe the use cases used to design the framework.
 * Upon non-conformation the model transformations are executed the gather the errors and the violating model elements that are then reported back to the user
 
 
-### Use Case 2: Model initializer constraints for easy model creation from scratch
-* Constraints are expressed using the language of Formula 
-* The constraints are described in the meta models
+### Use Case 2: Model initializer constraints/transformations for easy model creation from scratch
+* Constraints and Transformations are expressed using the language of Formula 
+* The constraints and transformations are described in the meta models
 * The Formula domains are generated from the meta model and the constraints
+* Formula transformations are generated from the transformations (one to one copy?)
 * The Formula partial models are generated form the instance models if there are any
 * Formula will solve the constraints to create models that don't exist in the GME model and satisfies the constraints
+* Formula will execute the transformations to create models that satisfies the constraints
 * The generated models are merged back into the GME model.
 
 
@@ -53,6 +55,8 @@ These use cases are meant to describe possible reuse of the WebGME-Formula const
 
 ### Use Case r4: GECODE
 
+### Use Case r5: SPIN (SPARQL Inference Language)
+http://spinrdf.org/
 
 
 
