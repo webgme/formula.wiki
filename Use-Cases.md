@@ -48,12 +48,16 @@ This document describe the use cases used to design the framework.
 These use cases are meant to describe possible reuse of the WebGME-Formula constraint evaluation framework in support for other languages. 
 
 ### Use Case r1: OCL
+http://www.omg.org/spec/OCL/
 
 ### Use Case r2: Z3
+https://z3.codeplex.com/
 
 ### Use Case r3: Drools Rules
+http://www.drools.org/
 
 ### Use Case r4: GECODE
+http://www.gecode.org/
 
 ### Use Case r5: SPIN (SPARQL Inference Language)
 http://spinrdf.org/
